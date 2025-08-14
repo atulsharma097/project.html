@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+
+
+
+
+
+
+
+<body class="body">
+    
+        <h1>Our Menu</h1>  
+        <div class="underline"></div>
+    
+    <div>
+    <button class="btn" data-id="All">All</button>
+    <button class="btn" data-id="Breakfast">Breakfast</button>
+    <button class="btn" data-id="Lunch">Lunch</button>
+    <button class="btn" data-id="Shakes">Shakes</button>
+    <button class="btn" data-id="Dinner">Dinner</button></div>
+
+    
+<div class="section-center">
+    <article class="menu-item" data-id="Breakfast">
+        <img src="https://images.pexels.com/photos/5618033/pexels-photo-5618033.jpeg" alt class="image">
+        <div class="item-info">
+            <header>
+                <h4>Butter Milk</h4>
+                <h4>$15.99</h4>
+            </header>
+            <p class="item-text">I'm baby woke mlkshk wolf bitters live-edge blue bottle, hammock freegan copper mug whatever cold-pressed</p>
+        </div>
+    </article>
+
+     <article class="menu-item" data-id="Lunch">
+        <img src="https://images.pexels.com/photos/5618033/pexels-photo-5618033.jpeg" alt class="image">
+        <div class="item-info">
+            <header>
+                <h4>Butter Milk2</h4>
+                <h4>$15.99</h4>
+            </header>
+            <p class="item-text">I'm baby woke mlkshk wolf bitters live-edge blue bottle, hammock freegan copper mug whatever cold-pressed</p>
+        </div>
+    </article>
+     <article class="menu-item" data-id="Shakes">
+        <img src="https://images.pexels.com/photos/5618033/pexels-photo-5618033.jpeg" alt class="image">
+        <div class="item-info">
+            <header>
+                <h4>Butter Milk3</h4>
+                <h4>$15.99</h4>
+            </header>
+            <p class="item-text">I'm baby woke mlkshk wolf bitters live-edge blue bottle, hammock freegan copper mug whatever cold-pressed</p>
+        </div>
+    </article>
+     <article class="menu-item" data-id="Dinner">
+        <img src="https://images.pexels.com/photos/5618033/pexels-photo-5618033.jpeg" alt class="image">
+        <div class="item-info">
+            <header>
+                <h4>Butter Milk4</h4>
+                <h4>$15.99</h4>
+            </header>
+            <p class="item-text">I'm baby woke mlkshk wolf bitters live-edge blue bottle, hammock freegan copper mug whatever cold-pressed</p>
+        </div>
+    </article>
+     <article class="menu-item" data-id="Breakfast">
+        <img src="https://images.pexels.com/photos/5618033/pexels-photo-5618033.jpeg" alt class="image">
+        <div class="item-info">
+            <header>
+                <h4>Butter Milk5</h4>
+                <h4>$15.99</h4>
+            </header>
+            <p class="item-text">I'm baby woke mlkshk wolf bitters live-edge blue bottle, hammock freegan copper mug whatever cold-pressed</p>
+        </div>
+    </article>
+     <article class="menu-item" data-id="Lunch">
+        <img src="https://images.pexels.com/photos/5618033/pexels-photo-5618033.jpeg" alt class="image">
+        <div class="item-info">
+            <header>
+                <h4>Butter Milk6</h4>
+                <h4>$15.99</h4>
+            </header>
+            <p class="item-text">I'm baby woke mlkshk wolf bitters live-edge blue bottle, hammock freegan copper mug whatever cold-pressed</p>
+        </div>
+    </article>
+     <article class="menu-item" data-id="Shakes">
+        <img src="https://images.pexels.com/photos/5618033/pexels-photo-5618033.jpeg" alt class="image">
+        <div class="item-info">
+            <header>
+                <h4>Butter Milk7</h4>
+                <h4>$15.99</h4>
+            </header>
+            <p class="item-text">I'm baby woke mlkshk wolf bitters live-edge blue bottle, hammock freegan copper mug whatever cold-pressed</p>
+        </div>
+    </article>
+     <article class="menu-item" data-id="Dinner">
+        <img src="https://images.pexels.com/photos/5618033/pexels-photo-5618033.jpeg" alt class="image">
+        <div class="item-info">
+            <header>
+                <h4>Butter Milk8</h4>
+                <h4>$15.99</h4>
+            </header>
+            <p class="item-text">I'm baby woke mlkshk wolf bitters live-edge blue bottle, hammock freegan copper mug whatever cold-pressed</p>
+        </div>
+    </article>
+</div>
+
+    
+   <script>
+    const buttons = document.querySelectorAll('.btn');
+    const menuItems = document.querySelectorAll('.menu-item');
+
+    buttons.forEach(button => {
+        button.addEventListener('click', () => {
+            const filter = button.getAttribute('data-id');
+            menuItems.forEach(item => {
+                if (filter === 'All' || item.getAttribute('data-id') === filter) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    });
+   </script>
+
+   
+</body>
+
+</html>
